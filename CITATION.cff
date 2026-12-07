@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these research artifacts, please cite this software repository and the accompanying manuscript."
+title: "RL-ValueLab: Business-Sustainable Reinforcement Learning research artifacts"
+type: software
+authors:
+  - family-names: Kuruganti
+    given-names: Phani Vasishta
+repository-code: "https://github.com/Vkuruganti/RL-ValueLab"
+keywords:
+  - reinforcement learning
+  - engineering economics
+  - governed autonomy
+  - RL-Ops
+  - reproducible research

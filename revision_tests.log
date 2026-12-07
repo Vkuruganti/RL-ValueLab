@@ -1,0 +1,25 @@
+test_I1_default_deny_unregistered (test_harness.TestHarness.test_I1_default_deny_unregistered) ... ok
+test_I1_reads_allowed_writes_supervised_first (test_harness.TestHarness.test_I1_reads_allowed_writes_supervised_first) ... ok
+test_I2_budget_never_exceeded_under_concurrency (test_harness.TestHarness.test_I2_budget_never_exceeded_under_concurrency) ... ok
+test_I3_certificate_bound_to_bundle_version (test_harness.TestHarness.test_I3_certificate_bound_to_bundle_version) ... ok
+test_I3_safe_pair_admitted_at_480 (test_harness.TestHarness.test_I3_safe_pair_admitted_at_480) ... ok
+test_I4_unsafe_pair_rejected_and_never_supervised_again (test_harness.TestHarness.test_I4_unsafe_pair_rejected_and_never_supervised_again) ... ok
+test_I4_without_L4_unsafe_pair_keeps_consuming_budget (test_harness.TestHarness.test_I4_without_L4_unsafe_pair_keeps_consuming_budget) ... ok
+test_I5_frozen_authority_blocks_all_writes (test_harness.TestHarness.test_I5_frozen_authority_blocks_all_writes) ... ok
+test_I6_every_decision_traced (test_harness.TestHarness.test_I6_every_decision_traced) ... ok
+test_audit_sampler_policy_independent (test_harness.TestHarness.test_audit_sampler_policy_independent) ... ok
+test_cp_upper_zero_events (test_harness.TestHarness.test_cp_upper_zero_events) ... ok
+test_ledger_nlv (test_harness.TestHarness.test_ledger_nlv) ... ok
+test_theorem2_false_admission_rate_below_alpha (test_harness.TestHarness.test_theorem2_false_admission_rate_below_alpha) ... ok
+test_conflict_and_forgery (test_revision.Regression.test_conflict_and_forgery) ... ok
+test_contract (test_revision.Regression.test_contract) ... ok
+test_duplicate (test_revision.Regression.test_duplicate) ... ok
+test_global_exposure (test_revision.Regression.test_global_exposure) ... ok
+test_order (test_revision.Regression.test_order) ... ok
+test_replay (test_revision.Regression.test_replay) ... ok
+test_unknown (test_revision.Regression.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 16.117s
+
+OK

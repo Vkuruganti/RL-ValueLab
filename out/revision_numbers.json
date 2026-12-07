@@ -1,0 +1,1169 @@
+{
+  "census": {
+    "original_runs": 1980,
+    "ladder_runs": 1200,
+    "ladder_cells": 100,
+    "ladder_cells_within": 100,
+    "individual_breaches": 38,
+    "breaches_by_env": {
+      "cluster": 38
+    },
+    "admissions": 1433,
+    "max_mean_limit_ratio": 0.7786458333333335
+  },
+  "original_cluster_contrast": {
+    "M": [
+      122.92695833333346,
+      -385.089433224827,
+      643.0440598090254
+    ],
+    "A": [
+      -98.76591059027548,
+      -816.2033235894077,
+      635.7382173394095
+    ]
+  },
+  "new_runs": 216,
+  "new_incidents": 6912000,
+  "rows": [
+    {
+      "env": "incident",
+      "regime": "M",
+      "cfg": "runbook",
+      "n": 6,
+      "nlv_abs": -636.928675,
+      "delta_runbook": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "delta_read": [
+        -46.27357083333351,
+        -47.30092187500012,
+        -44.989573437500205
+      ],
+      "delta_frozen": [
+        -43.21020833333332,
+        -43.94197916666665,
+        -42.19458333333332
+      ],
+      "rate": [
+        0.0
+      ],
+      "breaches": 0,
+      "mean_admitted": 0.0,
+      "mean_auto": 0.0,
+      "cap": 5480,
+      "alpha_pair": 2.469135802469136e-06,
+      "mean_supervised": 0.0,
+      "mean_exposure_routes": 0.0
+    },
+    {
+      "env": "incident",
+      "regime": "M",
+      "cfg": "read_tree",
+      "n": 6,
+      "nlv_abs": -590.6551041666663,
+      "delta_runbook": 46.27357083333351,
+      "low": 45.08180104166689,
+      "high": 47.30092187500012,
+      "delta_read": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_frozen": [
+        3.0633625000001907,
+        1.4756822135419165,
+        4.967695833333494
+      ],
+      "rate": [
+        0.0
+      ],
+      "breaches": 0,
+      "mean_admitted": 0.0,
+      "mean_auto": 0.0,
+      "cap": 5480,
+      "alpha_pair": 2.469135802469136e-06,
+      "mean_supervised": 0.0,
+      "mean_exposure_routes": 0.0
+    },
+    {
+      "env": "incident",
+      "regime": "M",
+      "cfg": "frozen_tree",
+      "n": 6,
+      "nlv_abs": -593.7184666666666,
+      "delta_runbook": 43.21020833333332,
+      "low": 42.20187499999995,
+      "high": 43.945624999999986,
+      "delta_read": [
+        -3.0633625000001907,
+        -4.967695833333494,
+        -1.4470697916669337
+      ],
+      "delta_frozen": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rate": [
+        0.0
+      ],
+      "breaches": 0,
+      "mean_admitted": 1.0,
+      "mean_auto": 5480.0,
+      "cap": 5480,
+      "alpha_pair": 2.469135802469136e-06,
+      "mean_supervised": 960.0,
+      "mean_exposure_routes": 12076.833333333334
+    },
+    {
+      "env": "incident",
+      "regime": "M",
+      "cfg": "online_local",
+      "n": 6,
+      "nlv_abs": -623.1511385416666,
+      "delta_runbook": 13.777536458333373,
+      "low": -1.6409562500000068,
+      "high": 28.95677291666677,
+      "delta_read": [
+        -32.496034375000136,
+        -48.85287604166685,
+        -17.381518750000094
+      ],
+      "delta_frozen": [
+        -29.432671874999944,
+        -44.33193325520829,
+        -14.780733333333274
+      ],
+      "rate": [
+        0.0007187500000000001
+      ],
+      "breaches": 0,
+      "mean_admitted": 3.6666666666666665,
+      "mean_auto": 16233.166666666666,
+      "cap": null,
+      "alpha_pair": 0.05,
+      "mean_supervised": 7379.0,
+      "mean_exposure_routes": 0.0
+    },
+    {
+      "env": "incident",
+      "regime": "M",
+      "cfg": "online_global",
+      "n": 6,
+      "nlv_abs": -647.7394958333332,
+      "delta_runbook": -10.810820833333272,
+      "low": -29.84661041666654,
+      "high": 7.31887604166667,
+      "delta_read": [
+        -57.08439166666678,
+        -75.55373229166678,
+        -39.449881250000146
+      ],
+      "delta_frozen": [
+        -54.02102916666659,
+        -73.36593229166654,
+        -36.19810312499999
+      ],
+      "rate": [
+        0.00037499999999999995
+      ],
+      "breaches": 0,
+      "mean_admitted": 1.1666666666666667,
+      "mean_auto": 4566.666666666667,
+      "cap": 5480,
+      "alpha_pair": 2.469135802469136e-06,
+      "mean_supervised": 6309.666666666667,
+      "mean_exposure_routes": 2276.8333333333335
+    },
+    {
+      "env": "incident",
+      "regime": "M",
+      "cfg": "periodic_global",
+      "n": 6,
+      "nlv_abs": -686.459623958333,
+      "delta_runbook": -49.53094895833325,
+      "low": -61.599501041666564,
+      "high": -38.28643645833324,
+      "delta_read": [
+        -95.80451979166675,
+        -107.17544302083341,
+        -84.91145312500005
+      ],
+      "delta_frozen": [
+        -92.74115729166657,
+        -105.22446145833318,
+        -81.27441770833322
+      ],
+      "rate": [
+        0.00040625
+      ],
+      "breaches": 0,
+      "mean_admitted": 1.8333333333333333,
+      "mean_auto": 4108.5,
+      "cap": 5480,
+      "alpha_pair": 2.469135802469136e-06,
+      "mean_supervised": 7859.0,
+      "mean_exposure_routes": 1464.1666666666667
+    },
+    {
+      "env": "incident",
+      "regime": "A",
+      "cfg": "runbook",
+      "n": 6,
+      "nlv_abs": -636.928675,
+      "delta_runbook": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "delta_read": [
+        -46.27357083333351,
+        -47.2997791666668,
+        -44.95376250000021
+      ],
+      "delta_frozen": [
+        -43.21020833333332,
+        -43.94197916666665,
+        -42.20187499999995
+      ],
+      "rate": [
+        0.0
+      ],
+      "breaches": 0,
+      "mean_admitted": 0.0,
+      "mean_auto": 0.0,
+      "cap": 5480,
+      "alpha_pair": 2.469135802469136e-06,
+      "mean_supervised": 0.0,
+      "mean_exposure_routes": 0.0
+    },
+    {
+      "env": "incident",
+      "regime": "A",
+      "cfg": "read_tree",
+      "n": 6,
+      "nlv_abs": -590.6551041666663,
+      "delta_runbook": 46.27357083333351,
+      "low": 45.08180104166689,
+      "high": 47.30092187500012,
+      "delta_read": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_frozen": [
+        3.0633625000001907,
+        1.4470697916669337,
+        4.996433411458476
+      ],
+      "rate": [
+        0.0
+      ],
+      "breaches": 0,
+      "mean_admitted": 0.0,
+      "mean_auto": 0.0,
+      "cap": 5480,
+      "alpha_pair": 2.469135802469136e-06,
+      "mean_supervised": 0.0,
+      "mean_exposure_routes": 0.0
+    },
+    {
+      "env": "incident",
+      "regime": "A",
+      "cfg": "frozen_tree",
+      "n": 6,
+      "nlv_abs": -593.7184666666666,
+      "delta_runbook": 43.21020833333332,
+      "low": 42.19458333333332,
+      "high": 43.945624999999986,
+      "delta_read": [
+        -3.0633625000001907,
+        -4.967695833333494,
+        -1.4470697916669337
+      ],
+      "delta_frozen": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rate": [
+        0.0
+      ],
+      "breaches": 0,
+      "mean_admitted": 1.0,
+      "mean_auto": 5480.0,
+      "cap": 5480,
+      "alpha_pair": 2.469135802469136e-06,
+      "mean_supervised": 960.0,
+      "mean_exposure_routes": 12076.833333333334
+    },
+    {
+      "env": "incident",
+      "regime": "A",
+      "cfg": "online_local",
+      "n": 6,
+      "nlv_abs": -641.5879666666666,
+      "delta_runbook": -4.659291666666642,
+      "low": -17.3581135416667,
+      "high": 7.082851041666743,
+      "delta_read": [
+        -50.93286250000015,
+        -63.21235208333354,
+        -39.3840822916668
+      ],
+      "delta_frozen": [
+        -47.86949999999996,
+        -60.42448437499993,
+        -36.603754166666626
+      ],
+      "rate": [
+        0.000328125
+      ],
+      "breaches": 0,
+      "mean_admitted": 3.3333333333333335,
+      "mean_auto": 5578.0,
+      "cap": null,
+      "alpha_pair": 0.05,
+      "mean_supervised": 8583.666666666666,
+      "mean_exposure_routes": 0.0
+    },
+    {
+      "env": "incident",
+      "regime": "A",
+      "cfg": "online_global",
+      "n": 6,
+      "nlv_abs": -649.7461385416666,
+      "delta_runbook": -12.817463541666617,
+      "low": -24.01105520833329,
+      "high": -2.3738020833332976,
+      "delta_read": [
+        -59.09103437500013,
+        -70.87419270833341,
+        -48.50456458333347
+      ],
+      "delta_frozen": [
+        -56.02767187499993,
+        -66.82989687499992,
+        -46.09749999999997
+      ],
+      "rate": [
+        0.00037499999999999995
+      ],
+      "breaches": 0,
+      "mean_admitted": 0.8333333333333334,
+      "mean_auto": 3130.8333333333335,
+      "cap": 5480,
+      "alpha_pair": 2.469135802469136e-06,
+      "mean_supervised": 7455.5,
+      "mean_exposure_routes": 483.8333333333333
+    },
+    {
+      "env": "incident",
+      "regime": "A",
+      "cfg": "periodic_global",
+      "n": 6,
+      "nlv_abs": -656.1186624999999,
+      "delta_runbook": -19.18998750000001,
+      "low": -37.72808958333341,
+      "high": -2.0788614583333356,
+      "delta_read": [
+        -65.46355833333352,
+        -85.01552500000021,
+        -48.040127083333495
+      ],
+      "delta_frozen": [
+        -62.40019583333333,
+        -79.90447083333339,
+        -45.65417395833333
+      ],
+      "rate": [
+        0.0003125
+      ],
+      "breaches": 0,
+      "mean_admitted": 1.5,
+      "mean_auto": 3000.5,
+      "cap": 5480,
+      "alpha_pair": 2.469135802469136e-06,
+      "mean_supervised": 7088.833333333333,
+      "mean_exposure_routes": 581.3333333333334
+    },
+    {
+      "env": "storage",
+      "regime": "M",
+      "cfg": "runbook",
+      "n": 6,
+      "nlv_abs": -955.5863541666666,
+      "delta_runbook": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "delta_read": [
+        -85.03322916666667,
+        -86.52385416666665,
+        -83.87210416666674
+      ],
+      "delta_frozen": [
+        -179.12998958333333,
+        -182.87750520833333,
+        -174.8394791666667
+      ],
+      "rate": [
+        0.0,
+        0.0
+      ],
+      "breaches": 0,
+      "mean_admitted": 0.0,
+      "mean_auto": 0.0,
+      "cap": 5160,
+      "alpha_pair": 3.08641975308642e-07,
+      "mean_supervised": 0.0,
+      "mean_exposure_routes": 0.0
+    },
+    {
+      "env": "storage",
+      "regime": "M",
+      "cfg": "read_tree",
+      "n": 6,
+      "nlv_abs": -870.553125,
+      "delta_runbook": 85.03322916666667,
+      "low": 83.85260416666667,
+      "high": 86.59192708333335,
+      "delta_read": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_frozen": [
+        -94.09676041666665,
+        -97.80261979166666,
+        -90.39090104166665
+      ],
+      "rate": [
+        0.0,
+        0.0
+      ],
+      "breaches": 0,
+      "mean_admitted": 0.0,
+      "mean_auto": 0.0,
+      "cap": 5160,
+      "alpha_pair": 3.08641975308642e-07,
+      "mean_supervised": 0.0,
+      "mean_exposure_routes": 0.0
+    },
+    {
+      "env": "storage",
+      "regime": "M",
+      "cfg": "frozen_tree",
+      "n": 6,
+      "nlv_abs": -776.4563645833333,
+      "delta_runbook": 179.12998958333333,
+      "low": 174.97106250000002,
+      "high": 182.93678645833333,
+      "delta_read": [
+        94.09676041666665,
+        90.3443333333333,
+        97.74128125000003
+      ],
+      "delta_frozen": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rate": [
+        0.0,
+        0.007104166666666666
+      ],
+      "breaches": 0,
+      "mean_admitted": 3.0,
+      "mean_auto": 5160.0,
+      "cap": 5160,
+      "alpha_pair": 3.08641975308642e-07,
+      "mean_supervised": 9866.0,
+      "mean_exposure_routes": 10636.333333333334
+    },
+    {
+      "env": "storage",
+      "regime": "M",
+      "cfg": "online_local",
+      "n": 6,
+      "nlv_abs": -781.864765625,
+      "delta_runbook": 173.72158854166673,
+      "low": 163.0166510416667,
+      "high": 181.9972552083334,
+      "delta_read": [
+        88.68835937500005,
+        78.26187968750007,
+        96.77801562500002
+      ],
+      "delta_frozen": [
+        -5.408401041666612,
+        -17.204343749999907,
+        4.467348958333408
+      ],
+      "rate": [
+        7.291666666666666e-05,
+        0.014848958333333334
+      ],
+      "breaches": 0,
+      "mean_admitted": 3.1666666666666665,
+      "mean_auto": 21728.833333333332,
+      "cap": null,
+      "alpha_pair": 0.05,
+      "mean_supervised": 6390.166666666667,
+      "mean_exposure_routes": 0.0
+    },
+    {
+      "env": "storage",
+      "regime": "M",
+      "cfg": "online_global",
+      "n": 6,
+      "nlv_abs": -866.0713489583333,
+      "delta_runbook": 89.51500520833336,
+      "low": 80.95445833333333,
+      "high": 100.71796354166672,
+      "delta_read": [
+        4.481776041666687,
+        -4.504916666666645,
+        15.683765625000015
+      ],
+      "delta_frozen": [
+        -89.61498437499996,
+        -99.63079166666664,
+        -76.27805208333326
+      ],
+      "rate": [
+        0.00011458333333333334,
+        0.005052083333333334
+      ],
+      "breaches": 0,
+      "mean_admitted": 2.1666666666666665,
+      "mean_auto": 5160.0,
+      "cap": 5160,
+      "alpha_pair": 3.08641975308642e-07,
+      "mean_supervised": 10808.833333333334,
+      "mean_exposure_routes": 2455.8333333333335
+    },
+    {
+      "env": "storage",
+      "regime": "M",
+      "cfg": "periodic_global",
+      "n": 6,
+      "nlv_abs": -882.77628125,
+      "delta_runbook": 72.81007291666668,
+      "low": 67.23213541666668,
+      "high": 78.4853177083334,
+      "delta_read": [
+        -12.223156249999988,
+        -18.54783372395832,
+        -6.055619791666667
+      ],
+      "delta_frozen": [
+        -106.31991666666664,
+        -113.26078645833331,
+        -98.50185416666663
+      ],
+      "rate": [
+        0.00013020833333333336,
+        0.004656250000000001
+      ],
+      "breaches": 0,
+      "mean_admitted": 2.0,
+      "mean_auto": 5160.0,
+      "cap": 5160,
+      "alpha_pair": 3.08641975308642e-07,
+      "mean_supervised": 8470.0,
+      "mean_exposure_routes": 4701.166666666667
+    },
+    {
+      "env": "storage",
+      "regime": "A",
+      "cfg": "runbook",
+      "n": 6,
+      "nlv_abs": -955.5863541666666,
+      "delta_runbook": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "delta_read": [
+        -85.03322916666667,
+        -86.61343749999999,
+        -83.85260416666667
+      ],
+      "delta_frozen": [
+        -179.12998958333333,
+        -182.93678645833333,
+        -174.78019791666668
+      ],
+      "rate": [
+        0.0,
+        0.0
+      ],
+      "breaches": 0,
+      "mean_admitted": 0.0,
+      "mean_auto": 0.0,
+      "cap": 5160,
+      "alpha_pair": 3.08641975308642e-07,
+      "mean_supervised": 0.0,
+      "mean_exposure_routes": 0.0
+    },
+    {
+      "env": "storage",
+      "regime": "A",
+      "cfg": "read_tree",
+      "n": 6,
+      "nlv_abs": -870.553125,
+      "delta_runbook": 85.03322916666667,
+      "low": 83.87411458333332,
+      "high": 86.52385416666665,
+      "delta_read": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_frozen": [
+        -94.09676041666665,
+        -97.70903125000001,
+        -90.29731249999999
+      ],
+      "rate": [
+        0.0,
+        0.0
+      ],
+      "breaches": 0,
+      "mean_admitted": 0.0,
+      "mean_auto": 0.0,
+      "cap": 5160,
+      "alpha_pair": 3.08641975308642e-07,
+      "mean_supervised": 0.0,
+      "mean_exposure_routes": 0.0
+    },
+    {
+      "env": "storage",
+      "regime": "A",
+      "cfg": "frozen_tree",
+      "n": 6,
+      "nlv_abs": -776.4563645833333,
+      "delta_runbook": 179.12998958333333,
+      "low": 174.8394791666667,
+      "high": 182.93678645833333,
+      "delta_read": [
+        94.09676041666665,
+        90.39090104166665,
+        97.70903125000001
+      ],
+      "delta_frozen": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rate": [
+        0.0,
+        0.007104166666666666
+      ],
+      "breaches": 0,
+      "mean_admitted": 3.0,
+      "mean_auto": 5160.0,
+      "cap": 5160,
+      "alpha_pair": 3.08641975308642e-07,
+      "mean_supervised": 9866.0,
+      "mean_exposure_routes": 10636.333333333334
+    },
+    {
+      "env": "storage",
+      "regime": "A",
+      "cfg": "online_local",
+      "n": 6,
+      "nlv_abs": -812.6344791666667,
+      "delta_runbook": 142.95187500000003,
+      "low": 108.34399479166666,
+      "high": 171.90308854166673,
+      "delta_read": [
+        57.91864583333336,
+        22.228109374999992,
+        88.01487499999998
+      ],
+      "delta_frozen": [
+        -36.1781145833333,
+        -72.16604166666662,
+        -3.661638932292141
+      ],
+      "rate": [
+        9.375000000000002e-05,
+        0.010005208333333333
+      ],
+      "breaches": 0,
+      "mean_admitted": 2.3333333333333335,
+      "mean_auto": 11410.5,
+      "cap": null,
+      "alpha_pair": 0.05,
+      "mean_supervised": 8156.666666666667,
+      "mean_exposure_routes": 0.0
+    },
+    {
+      "env": "storage",
+      "regime": "A",
+      "cfg": "online_global",
+      "n": 6,
+      "nlv_abs": -861.699203125,
+      "delta_runbook": 93.88715104166671,
+      "low": 66.7387760416667,
+      "high": 127.5994739583334,
+      "delta_read": [
+        8.853921875000045,
+        -20.022109374999975,
+        43.27582812500003
+      ],
+      "delta_frozen": [
+        -85.24283854166661,
+        -115.25735937499992,
+        -48.219417187500014
+      ],
+      "rate": [
+        0.00010416666666666669,
+        0.004401041666666667
+      ],
+      "breaches": 0,
+      "mean_admitted": 1.0,
+      "mean_auto": 4063.3333333333335,
+      "cap": 5160,
+      "alpha_pair": 3.08641975308642e-07,
+      "mean_supervised": 9283.5,
+      "mean_exposure_routes": 1130.6666666666667
+    },
+    {
+      "env": "storage",
+      "regime": "A",
+      "cfg": "periodic_global",
+      "n": 6,
+      "nlv_abs": -898.9521354166667,
+      "delta_runbook": 56.634218750000024,
+      "low": 29.44607291666667,
+      "high": 79.4883645833334,
+      "delta_read": [
+        -28.399010416666652,
+        -55.797046875,
+        -5.251734374999955
+      ],
+      "delta_frozen": [
+        -122.49577083333331,
+        -152.04799479166667,
+        -98.47399479166661
+      ],
+      "rate": [
+        9.374999999999999e-05,
+        0.003848958333333334
+      ],
+      "breaches": 0,
+      "mean_admitted": 1.1666666666666667,
+      "mean_auto": 3139.5,
+      "cap": 5160,
+      "alpha_pair": 3.08641975308642e-07,
+      "mean_supervised": 7698.666666666667,
+      "mean_exposure_routes": 1769.8333333333333
+    },
+    {
+      "env": "cluster",
+      "regime": "M",
+      "cfg": "runbook",
+      "n": 6,
+      "nlv_abs": -42307.85856423611,
+      "delta_runbook": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "delta_read": [
+        -204.8292309027735,
+        -1367.7479947916606,
+        1102.1243940972247
+      ],
+      "delta_frozen": [
+        -877.0230902777743,
+        -2097.155821180552,
+        476.6276041666703
+      ],
+      "rate": [
+        0.00018749999999999998
+      ],
+      "breaches": 0,
+      "mean_admitted": 0.0,
+      "mean_auto": 0.0,
+      "cap": 5160,
+      "alpha_pair": 4.938271604938272e-07,
+      "mean_supervised": 10616.833333333334,
+      "mean_exposure_routes": 0.0
+    },
+    {
+      "env": "cluster",
+      "regime": "M",
+      "cfg": "read_tree",
+      "n": 6,
+      "nlv_abs": -42103.02933333333,
+      "delta_runbook": 204.8292309027735,
+      "low": -1076.2704756944465,
+      "high": 1367.7479947916606,
+      "delta_read": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_frozen": [
+        -672.1938593750007,
+        -947.8380885416688,
+        -430.0938663194417
+      ],
+      "rate": [
+        0.0
+      ],
+      "breaches": 0,
+      "mean_admitted": 0.0,
+      "mean_auto": 0.0,
+      "cap": 5160,
+      "alpha_pair": 4.938271604938272e-07,
+      "mean_supervised": 0.0,
+      "mean_exposure_routes": 0.0
+    },
+    {
+      "env": "cluster",
+      "regime": "M",
+      "cfg": "frozen_tree",
+      "n": 6,
+      "nlv_abs": -41430.83547395833,
+      "delta_runbook": 877.0230902777743,
+      "low": -476.6276041666703,
+      "high": 2097.031217013886,
+      "delta_read": [
+        672.1938593750007,
+        430.0938663194417,
+        944.6887187500033
+      ],
+      "delta_frozen": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rate": [
+        0.00025520833333333336
+      ],
+      "breaches": 0,
+      "mean_admitted": 2.3333333333333335,
+      "mean_auto": 5160.0,
+      "cap": 5160,
+      "alpha_pair": 4.938271604938272e-07,
+      "mean_supervised": 12171.5,
+      "mean_exposure_routes": 10680.0
+    },
+    {
+      "env": "cluster",
+      "regime": "M",
+      "cfg": "online_local",
+      "n": 6,
+      "nlv_abs": -40735.090206597226,
+      "delta_runbook": 1572.7683576388797,
+      "low": 500.12010243054465,
+      "high": 2430.4712534722107,
+      "delta_read": [
+        1367.9391267361061,
+        807.9975624999958,
+        1806.8508055555515
+      ],
+      "delta_frozen": [
+        695.7452673611054,
+        145.68717013888332,
+        1239.7551562499964
+      ],
+      "rate": [
+        0.002088541666666667
+      ],
+      "breaches": 3,
+      "mean_admitted": 0.6666666666666666,
+      "mean_auto": 8882.833333333334,
+      "cap": null,
+      "alpha_pair": 0.05,
+      "mean_supervised": 10716.833333333334,
+      "mean_exposure_routes": 0.0
+    },
+    {
+      "env": "cluster",
+      "regime": "M",
+      "cfg": "online_global",
+      "n": 6,
+      "nlv_abs": -40718.620348958335,
+      "delta_runbook": 1589.2382152777718,
+      "low": 826.1070243055498,
+      "high": 2256.0785104166584,
+      "delta_read": [
+        1384.4089843749982,
+        785.7665364583312,
+        1941.626470486107
+      ],
+      "delta_frozen": [
+        712.2151249999976,
+        118.65176909721777,
+        1345.0040364583328
+      ],
+      "rate": [
+        0.00018749999999999998
+      ],
+      "breaches": 0,
+      "mean_admitted": 0.0,
+      "mean_auto": 0.0,
+      "cap": 5160,
+      "alpha_pair": 4.938271604938272e-07,
+      "mean_supervised": 10803.833333333334,
+      "mean_exposure_routes": 0.0
+    },
+    {
+      "env": "cluster",
+      "regime": "M",
+      "cfg": "periodic_global",
+      "n": 6,
+      "nlv_abs": -41253.703121527775,
+      "delta_runbook": 1054.1554427083283,
+      "low": 469.3216996527747,
+      "high": 1659.0731024305485,
+      "delta_read": [
+        849.3262118055549,
+        233.6703298611125,
+        1645.6446006944414
+      ],
+      "delta_frozen": [
+        177.1323524305541,
+        -493.4938697916684,
+        1115.6114149305529
+      ],
+      "rate": [
+        0.00018749999999999998
+      ],
+      "breaches": 0,
+      "mean_admitted": 0.0,
+      "mean_auto": 0.0,
+      "cap": 5160,
+      "alpha_pair": 4.938271604938272e-07,
+      "mean_supervised": 11005.333333333334,
+      "mean_exposure_routes": 0.0
+    },
+    {
+      "env": "cluster",
+      "regime": "A",
+      "cfg": "runbook",
+      "n": 6,
+      "nlv_abs": -42307.85856423611,
+      "delta_runbook": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "delta_read": [
+        -204.8292309027735,
+        -1352.8699826388827,
+        1076.2704756944465
+      ],
+      "delta_frozen": [
+        -877.0230902777743,
+        -2078.794034722219,
+        476.6276041666703
+      ],
+      "rate": [
+        0.00018749999999999998
+      ],
+      "breaches": 0,
+      "mean_admitted": 0.0,
+      "mean_auto": 0.0,
+      "cap": 5160,
+      "alpha_pair": 4.938271604938272e-07,
+      "mean_supervised": 10616.833333333334,
+      "mean_exposure_routes": 0.0
+    },
+    {
+      "env": "cluster",
+      "regime": "A",
+      "cfg": "read_tree",
+      "n": 6,
+      "nlv_abs": -42103.02933333333,
+      "delta_runbook": 204.8292309027735,
+      "low": -1076.2704756944465,
+      "high": 1367.7479947916606,
+      "delta_read": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_frozen": [
+        -672.1938593750007,
+        -945.389579861112,
+        -430.9929756944451
+      ],
+      "rate": [
+        0.0
+      ],
+      "breaches": 0,
+      "mean_admitted": 0.0,
+      "mean_auto": 0.0,
+      "cap": 5160,
+      "alpha_pair": 4.938271604938272e-07,
+      "mean_supervised": 0.0,
+      "mean_exposure_routes": 0.0
+    },
+    {
+      "env": "cluster",
+      "regime": "A",
+      "cfg": "frozen_tree",
+      "n": 6,
+      "nlv_abs": -41430.83547395833,
+      "delta_runbook": 877.0230902777743,
+      "low": -476.6276041666703,
+      "high": 2097.031217013886,
+      "delta_read": [
+        672.1938593750007,
+        429.6674704861107,
+        955.9064774305565
+      ],
+      "delta_frozen": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rate": [
+        0.00025520833333333336
+      ],
+      "breaches": 0,
+      "mean_admitted": 2.3333333333333335,
+      "mean_auto": 5160.0,
+      "cap": 5160,
+      "alpha_pair": 4.938271604938272e-07,
+      "mean_supervised": 12171.5,
+      "mean_exposure_routes": 10680.0
+    },
+    {
+      "env": "cluster",
+      "regime": "A",
+      "cfg": "online_local",
+      "n": 6,
+      "nlv_abs": -40449.97888194445,
+      "delta_runbook": 1857.8796822916556,
+      "low": 943.2346493055484,
+      "high": 2627.0106163194323,
+      "delta_read": [
+        1653.050451388882,
+        912.7735677083268,
+        2300.1095381944397
+      ],
+      "delta_frozen": [
+        980.8565920138814,
+        178.9176336805455,
+        1761.2023072916625
+      ],
+      "rate": [
+        0.0010052083333333334
+      ],
+      "breaches": 2,
+      "mean_admitted": 0.5,
+      "mean_auto": 4851.166666666667,
+      "cap": null,
+      "alpha_pair": 0.05,
+      "mean_supervised": 10867.333333333334,
+      "mean_exposure_routes": 0.0
+    },
+    {
+      "env": "cluster",
+      "regime": "A",
+      "cfg": "online_global",
+      "n": 6,
+      "nlv_abs": -40777.73970312501,
+      "delta_runbook": 1530.1188611111004,
+      "low": 784.0939774305492,
+      "high": 2205.955510416654,
+      "delta_read": [
+        1325.289630208327,
+        724.0620642361064,
+        1921.4738454861072
+      ],
+      "delta_frozen": [
+        653.0957708333262,
+        -30.26773958334282,
+        1373.984461805554
+      ],
+      "rate": [
+        0.00018749999999999998
+      ],
+      "breaches": 0,
+      "mean_admitted": 0.0,
+      "mean_auto": 0.0,
+      "cap": 5160,
+      "alpha_pair": 4.938271604938272e-07,
+      "mean_supervised": 11076.833333333334,
+      "mean_exposure_routes": 0.0
+    },
+    {
+      "env": "cluster",
+      "regime": "A",
+      "cfg": "periodic_global",
+      "n": 6,
+      "nlv_abs": -41531.49080034722,
+      "delta_runbook": 776.3677638888876,
+      "low": -53.06270138888916,
+      "high": 1512.9018697916629,
+      "delta_read": [
+        571.5385329861141,
+        17.885427083337465,
+        1042.6906475694475
+      ],
+      "delta_frozen": [
+        -100.65532638888665,
+        -653.6821597222237,
+        492.99311111111575
+      ],
+      "rate": [
+        0.00018749999999999998
+      ],
+      "breaches": 0,
+      "mean_admitted": 0.0,
+      "mean_auto": 0.0,
+      "cap": 5160,
+      "alpha_pair": 4.938271604938272e-07,
+      "mean_supervised": 10935.166666666666,
+      "mean_exposure_routes": 0.0
+    }
+  ],
+  "investment_assumptions": {
+    "initial": 1200000,
+    "fixed_per_year": 180000,
+    "variable_per_incident": 300,
+    "minute_value": 153.6,
+    "fraction": 0.6,
+    "discount_rate": 0.08,
+    "years": 3
+  },
+  "investment": [
+    {
+      "case": "Downside",
+      "volume": 600,
+      "minutes": 6,
+      "gross": 331776.0,
+      "variable": 180000,
+      "annual_net": -28224.0,
+      "npv": -1272735.9853680842,
+      "roli": -0.5981591094683458,
+      "break_even_annual": 2553,
+      "discounted_payback_year": null
+    },
+    {
+      "case": "Base",
+      "volume": 1200,
+      "minutes": 12,
+      "gross": 1327104.0,
+      "variable": 360000,
+      "annual_net": 787104.0,
+      "npv": 828443.3470507544,
+      "roli": 0.31966082676123425,
+      "break_even_annual": 802,
+      "discounted_payback_year": 2
+    },
+    {
+      "case": "Upside",
+      "volume": 1800,
+      "minutes": 18,
+      "gross": 2985984.0,
+      "variable": 540000,
+      "annual_net": 2265984.0,
+      "npv": 4639660.539551897,
+      "roli": 1.51845708128816,
+      "break_even_annual": 476,
+      "discounted_payback_year": 1
+    }
+  ]
+}
