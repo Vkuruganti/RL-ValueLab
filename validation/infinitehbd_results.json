@@ -1,0 +1,154 @@
+{
+  "source": {
+    "repository": "https://github.com/stepfun-ai/InfiniteHBD-Trace",
+    "file": "fault_trace.json",
+    "git_blob_sha": "59f75493a9dd1c3fd5345321ace8628ca929121b",
+    "paper": "https://arxiv.org/abs/2502.03885",
+    "analysis_scope": "Observed node-fault arrival and duration characterization; conditional trace-driven queue stress test. Not actual approval or intervention outcomes."
+  },
+  "trace": {
+    "events": 1168,
+    "starts": 584,
+    "ends": 584,
+    "affected_nodes": 231,
+    "first_start_day": 3.8955,
+    "last_start_day": 348.7927,
+    "last_event_day": 348.9798,
+    "observed_start_span_days": 344.8972,
+    "arrival_rate_per_hour": 0.07043161459897809,
+    "zero_interarrival_gaps": 55,
+    "interarrival_minutes": {
+      "n": 583,
+      "mean": 851.8901680960548,
+      "median": 334.8000000000029,
+      "p90": 2207.1743999999253,
+      "p95": 3088.656000000014,
+      "p99": 6673.271039999981,
+      "max": 21028.896
+    },
+    "interarrival_cv": 1.7558122053051513,
+    "daily_counts": {
+      "n_days": 346,
+      "mean": 1.6878612716763006,
+      "variance": 5.76962143740189,
+      "index_of_dispersion": 3.418303111885366,
+      "max": 20,
+      "zero_days": 116
+    },
+    "duration_hours": {
+      "n": 584,
+      "mean": 132.8401561643834,
+      "median": 20.389200000000017,
+      "p90": 311.3419200000003,
+      "p95": 737.6998800000002,
+      "p99": 1966.1272079999965,
+      "max": 3143.1263999999996
+    },
+    "unmatched_ends": 0,
+    "unmatched_starts": 0,
+    "overlap_same_key": 0,
+    "classes": {
+      "Hardware Failure / GPU": 158,
+      "Hardware Failure / Parameter Plane Cable": 40,
+      "Hardware Failure / NIC": 30,
+      "Other Failure / Unknown Error": 144,
+      "Other Failure / System Crash": 1,
+      "Hardware Failure / Power Supply": 26,
+      "Other Failure / Stress Test Failure": 97,
+      "Hardware Failure / Fan": 33,
+      "Software Failure / Other Failures": 12,
+      "Software Failure / File System": 3,
+      "Hardware Failure / Motherboard Battery": 1,
+      "Software Failure / Software Tool": 7,
+      "Other Failure / Change": 4,
+      "Software Failure / Operating System": 1,
+      "Software Failure / Firmware": 1,
+      "Other Failure / Training Task Troubleshooting": 14,
+      "Other Failure / Test": 2,
+      "Hardware Failure / Other Failures": 1,
+      "Hardware Failure / Motherboard": 4,
+      "Hardware Failure / CPU": 3,
+      "Hardware Failure / RAID Card": 1,
+      "Hardware Failure / Riser Card": 1
+    }
+  },
+  "queue": {
+    "replications": 1000,
+    "service_mean_minutes": 6,
+    "break_even_minutes": 13.520000000000001,
+    "scenarios": [
+      {
+        "arrival_rate_per_hour": 0.07043161459897809,
+        "reviewers": 1,
+        "analytic_mmc_sojourn_min": 6.0425587166724375,
+        "replay_mean_sojourn_min": 8.487897740435756,
+        "mc_se_min": 0.016711160979115347,
+        "replicate_mean_p025_min": 7.535005402755983,
+        "replicate_mean_p975_min": 9.588966145800892,
+        "mean_within_replicate_p95_min": 27.23669625629777,
+        "fraction_above_break_even": 0.1783852739726027,
+        "hypothetical_savings_per_proposal_usd": 772.9309070690664
+      },
+      {
+        "arrival_rate_per_hour": 0.07043161459897809,
+        "reviewers": 2,
+        "analytic_mmc_sojourn_min": 6.000074410107825,
+        "replay_mean_sojourn_min": 6.742187005771629,
+        "mc_se_min": 0.010173550331393855,
+        "replicate_mean_p025_min": 6.17625827046593,
+        "replicate_mean_p975_min": 7.3950471344027875,
+        "mean_within_replicate_p95_min": 20.65956943941993,
+        "fraction_above_break_even": 0.13255650684931553,
+        "hypothetical_savings_per_proposal_usd": 1041.072075913478
+      },
+      {
+        "arrival_rate_per_hour": 0.07043161459897809,
+        "reviewers": 3,
+        "analytic_mmc_sojourn_min": 6.000000116188856,
+        "replay_mean_sojourn_min": 6.351390516497733,
+        "mc_se_min": 0.00879079572558507,
+        "replicate_mean_p025_min": 5.844508906548748,
+        "replicate_mean_p975_min": 6.8885245614115265,
+        "mean_within_replicate_p95_min": 19.14508236629568,
+        "fraction_above_break_even": 0.1197431506849314,
+        "hypothetical_savings_per_proposal_usd": 1101.0984166659478
+      },
+      {
+        "arrival_rate_per_hour": 8,
+        "reviewers": 1,
+        "analytic_mmc_sojourn_min": 30,
+        "replay_mean_sojourn_min": 130.28139736789495,
+        "mc_se_min": 0.934025360216833,
+        "replicate_mean_p025_min": 81.08656763639091,
+        "replicate_mean_p975_min": 190.38650713744366,
+        "mean_within_replicate_p95_min": 349.98783602522315,
+        "fraction_above_break_even": 0.8296301369863024,
+        "hypothetical_savings_per_proposal_usd": -17934.550635708692
+      },
+      {
+        "arrival_rate_per_hour": 8,
+        "reviewers": 2,
+        "analytic_mmc_sojourn_min": 7.142857142857143,
+        "replay_mean_sojourn_min": 17.700710262650468,
+        "mc_se_min": 0.090884363468357,
+        "replicate_mean_p025_min": 13.224552208753874,
+        "replicate_mean_p975_min": 24.719075111868413,
+        "mean_within_replicate_p95_min": 61.66156549695061,
+        "fraction_above_break_even": 0.3996198630136984,
+        "hypothetical_savings_per_proposal_usd": -642.1570963431112
+      },
+      {
+        "arrival_rate_per_hour": 8,
+        "reviewers": 3,
+        "analytic_mmc_sojourn_min": 6.141906873614191,
+        "replay_mean_sojourn_min": 9.504095710988706,
+        "mc_se_min": 0.029302205408405526,
+        "replicate_mean_p025_min": 7.977325339914345,
+        "replicate_mean_p975_min": 11.48060817753736,
+        "mean_within_replicate_p95_min": 29.70503575529479,
+        "fraction_above_break_even": 0.24235102739726022,
+        "hypothetical_savings_per_proposal_usd": 616.8428987921329
+      }
+    ]
+  }
+}
