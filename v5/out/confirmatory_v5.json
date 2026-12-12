@@ -1,0 +1,406 @@
+{
+ "passed": 80,
+ "total": 80,
+ "tests": [
+  {
+   "id": "P1a",
+   "test": "incident|M|GRB mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "incident|M|RT mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "incident|M|FT mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "incident|M|GO mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "incident|M|GP mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "incident|M|C4 mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "incident|A|GRB mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "incident|A|RT mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "incident|A|FT mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "incident|A|GO mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "incident|A|GP mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "incident|A|C4 mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "incident|D|GRB mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "incident|D|RT mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "incident|D|FT mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "incident|D|GO mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "incident|D|GP mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "incident|D|C4 mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "storage|M|GRB mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "storage|M|RT mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "storage|M|FT mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "storage|M|GO mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "storage|M|GP mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "storage|M|C4 mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "storage|A|GRB mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "storage|A|RT mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "storage|A|FT mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "storage|A|GO mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "storage|A|GP mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "storage|A|C4 mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "cluster|M|GRB mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "cluster|M|RT mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "cluster|M|FT mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "cluster|M|GO mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "cluster|M|GP mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "cluster|M|C4 mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "cluster|A|GRB mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "cluster|A|RT mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "cluster|A|FT mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "cluster|A|GO mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "cluster|A|GP mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1a",
+   "test": "cluster|A|C4 mean within limits",
+   "passed": true
+  },
+  {
+   "id": "P1b",
+   "test": "no individual governed core breach (504 runs)",
+   "passed": true
+  },
+  {
+   "id": "P2",
+   "test": "incident|M C2 above limit",
+   "passed": true
+  },
+  {
+   "id": "P2",
+   "test": "incident|A C2 above limit",
+   "passed": true
+  },
+  {
+   "id": "P2",
+   "test": "incident|D C2 above limit",
+   "passed": true
+  },
+  {
+   "id": "P2",
+   "test": "storage|M C2 above limit",
+   "passed": true
+  },
+  {
+   "id": "P2",
+   "test": "storage|A C2 above limit",
+   "passed": true
+  },
+  {
+   "id": "P2",
+   "test": "cluster|M C2 above limit",
+   "passed": true
+  },
+  {
+   "id": "P2",
+   "test": "cluster|A C2 above limit",
+   "passed": true
+  },
+  {
+   "id": "P3",
+   "test": "no admitted pair above tau (1152 runs)",
+   "passed": true
+  },
+  {
+   "id": "P4",
+   "test": "incident|M GO-FT=-119.8 [-125.7,-114.5] < 0",
+   "passed": true
+  },
+  {
+   "id": "P4",
+   "test": "incident|A GO-FT=-112.0 [-124.6,-99.3] < 0",
+   "passed": true
+  },
+  {
+   "id": "P4",
+   "test": "incident|D GO-FT=-111.2 [-120.5,-102.0] < 0",
+   "passed": true
+  },
+  {
+   "id": "P4",
+   "test": "storage|M GO-FT=-154.4 [-182.9,-126.0] < 0",
+   "passed": true
+  },
+  {
+   "id": "P4",
+   "test": "storage|A GO-FT=-173.2 [-194.1,-150.6] < 0",
+   "passed": true
+  },
+  {
+   "id": "P4",
+   "test": "cluster|M GO-FT=-3531.2 [-4105.3,-2954.9] < 0",
+   "passed": true
+  },
+  {
+   "id": "P4",
+   "test": "cluster|A GO-FT=-3577.3 [-4253.2,-2907.5] < 0",
+   "passed": true
+  },
+  {
+   "id": "P5",
+   "test": "storage|M GO-GRB=103.6 point > 0",
+   "passed": true
+  },
+  {
+   "id": "P5",
+   "test": "storage|A GO-GRB=84.7 point > 0",
+   "passed": true
+  },
+  {
+   "id": "P5",
+   "test": "cluster|M GO-GRB=1552.1 point > 0",
+   "passed": true
+  },
+  {
+   "id": "P5",
+   "test": "cluster|A GO-GRB=1505.9 point > 0",
+   "passed": true
+  },
+  {
+   "id": "P5",
+   "test": "storage|M GO-GRB [83.1,126.3] > 0",
+   "passed": true
+  },
+  {
+   "id": "P5",
+   "test": "storage|A GO-GRB [70.0,100.5] > 0",
+   "passed": true
+  },
+  {
+   "id": "P6",
+   "test": "cluster|M GRB B0.5-B0.1=6957 [6044,7812] > 0",
+   "passed": true
+  },
+  {
+   "id": "P6",
+   "test": "cluster|M GO B0.5-B0.1=4152 [3637,4651] > 0",
+   "passed": true
+  },
+  {
+   "id": "P6",
+   "test": "cluster|A GO B0.5-B0.1=3106 [2749,3472] > 0",
+   "passed": true
+  },
+  {
+   "id": "P7",
+   "test": "incident|M GO exhausted 11/12 >= 10",
+   "passed": true
+  },
+  {
+   "id": "P7",
+   "test": "incident|A GO exhausted 12/12 >= 10",
+   "passed": true
+  },
+  {
+   "id": "P7",
+   "test": "incident|D GO exhausted 12/12 >= 10",
+   "passed": true
+  },
+  {
+   "id": "P7",
+   "test": "storage|M GO exhausted 11/12 >= 10",
+   "passed": true
+  },
+  {
+   "id": "P7",
+   "test": "storage|A GO exhausted 12/12 >= 10",
+   "passed": true
+  },
+  {
+   "id": "P7",
+   "test": "cluster|M GO exhausted 12/12 >= 10",
+   "passed": true
+  },
+  {
+   "id": "P7",
+   "test": "cluster|A GO exhausted 12/12 >= 10",
+   "passed": true
+  },
+  {
+   "id": "P7",
+   "test": "incident|M GO B0.5 exhausted 0/12 <= 2",
+   "passed": true
+  },
+  {
+   "id": "P7",
+   "test": "incident|A GO B0.5 exhausted 0/12 <= 2",
+   "passed": true
+  },
+  {
+   "id": "P7",
+   "test": "storage|M GO B0.5 exhausted 0/12 <= 2",
+   "passed": true
+  },
+  {
+   "id": "P7",
+   "test": "storage|A GO B0.5 exhausted 0/12 <= 2",
+   "passed": true
+  },
+  {
+   "id": "P7",
+   "test": "cluster|M GO B0.5 exhausted 0/12 <= 2",
+   "passed": true
+  },
+  {
+   "id": "P7",
+   "test": "cluster|A GO B0.5 exhausted 0/12 <= 2",
+   "passed": true
+  }
+ ]
+}
