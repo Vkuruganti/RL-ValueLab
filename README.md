@@ -137,12 +137,12 @@ Read [PROTOCOL_V5.md](v5/PROTOCOL_V5.md) for exact settings and [PREDICTIONS_V5.
 | [model.py](model.py) | A mathematical reference calculator. It evaluates policies and computes exact unconstrained and constrained optima in the simplified environments. These are reference bounds, not deployable controllers with perfect knowledge. |
 | [v5/sim_v5.py](v5/sim_v5.py) | The experiment engine: creates incidents, runs controllers, gathers evidence, applies governance, updates policies and records outcomes and costs. |
 | [v5/harness_v5.py](v5/harness_v5.py) | The permission and safety layer: checks actions, reserves budgets, processes labels and controls autonomous exposure. |
-| `v5/grid_v5.py` | The batch experiment runner: schedules every configuration and seed, executes jobs on CPU workers, and writes run records and selected detector logs. |
-| `v5/analyze_v5.py` | The research accountant and statistician: reads stored records, compares controllers, counts breaches and computes confidence intervals and paper tables. |
+| [v5/grid_v5.py](v5/grid_v5.py) | The batch experiment runner: schedules every configuration and seed, executes jobs on CPU workers, and writes run records and selected detector logs. |
+| [v5/analyze_v5.py](v5/analyze_v5.py) | The research accountant and statistician: reads stored records, compares controllers, counts breaches and computes confidence intervals and paper tables. |
 | [v5/confirm_v5.py](v5/confirm_v5.py) | The independent-of-training checklist: evaluates the 80 prespecified conditions against the fresh-seed results. It requires the analysis module and result records. |
 | [v5/prop3_bounds.py](v5/prop3_bounds.py) | Computes the analytical probability bounds for exhaustion of supervision budgets and the statistical rejection boundary. |
 | [v5/test_v5.py](v5/test_v5.py) | Six targeted tests of the v5 cap-overflow behavior, in addition to the 20 earlier harness tests. |
-| `v5/figures/` | Generates research diagrams and figures from the analysis. |
+| [v5/figures/](v5/figures/) | Generates research diagrams and figures from the analysis. |
 | `analytic/factorysim_queue.py` | A separate queueing model of reviewer capacity: estimates how much time proposed actions spend waiting and being reviewed, and how delay affects expected recovery costs. |
 | `analytic/rl_value_cadence.py` | A separate mathematical and Monte Carlo model of refresh frequency: balances the value of fresher decisions against update costs. |
 
@@ -169,9 +169,18 @@ The following are findings of the supplied synthetic v5 study, not claims of mea
 
 The lesson is not that RL always wins or always loses. **Better governance, better static automation or a different allocation of scarce operational risk can be worth more than additional learning.** Architectures must be compared under realistic constraints and against strong feasible alternatives.
 
+### Published numerical outputs
+
+- [Core comparison table](v5/out/core_table.csv): the original development-seed summary across seven environment/reward combinations and ten controllers, including incremental operational NLV, bootstrap interval endpoints, safety breaches and governance activity.
+- [Confirmatory results](v5/out/confirmatory_v5.json): all 80 recorded fresh-seed check verdicts and the statistics used in their evaluation.
+
+These are exact archived outputs, not newly generated results. They permit inspection of the reported findings, but independent regeneration of the complete analysis still requires the seed-level records and detector logs.
+
+The [external GPU fault-trace replay](validation/README.md) is a separate exploratory experiment with its own source code and numerical outputs.
+
 ## Reproducibility and repository status
 
-**Publication status:** the v5 source and evidence package is being migrated to this repository. The harness, simulation engine, tests, analytical bound program, confirmation program and protocol/prediction documents are available now. The grid runner, statistical analysis module, v5 result datasets, detector logs and generated outputs are not yet fully published here. A fresh clone is not currently sufficient to reproduce the entire v5 study. The earlier protocol remains available in the root directories.
+**Publication status:** the v5 source and evidence package is being migrated to this repository. The harness, simulation engine, grid runner, statistical analysis module, figure-generation scripts, tests, analytical bound program, confirmation program and protocol/prediction documents are available now, along with the original core comparison table and confirmatory-check results. The v5 seed-level datasets, detector logs, full numerical summary and generated PNG figures are not yet published here. A fresh clone is not currently sufficient to reproduce the entire v5 study. The earlier protocol remains available in the root directories.
 
 ### Run the currently available checks
 
